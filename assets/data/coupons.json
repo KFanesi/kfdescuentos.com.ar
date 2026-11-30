@@ -147,16 +147,16 @@
     "active": false
   },
   {
-    "id": "cupon-player1",
+    "id": "cupon-hayamor",
     "brand": "Mercado Libre",
-    "title": "Cupón $5.000 OFF",
+    "title": "$7.000 OFF Compra min $70.000",
     "description": "Lista de productos de Mercado Libre para usar con el cupón.",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
-    "url": "https://meli.la/1dCyu2m",
-    "active": false
+    "url": "https://meli.la/2oFNHFU",
+    "active": true
   },
   {
     "id": "cupon-misrecomendaciones",
