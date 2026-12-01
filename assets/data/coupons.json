@@ -112,8 +112,8 @@
   {
     "id": "cupon-compraschicas",
     "brand": "Mercado Libre",
-    "title": "$9.000 OFF DINERO DISPONIBLE",
-    "description": "Compras chicas",
+    "title": "Cupon Diario",
+    "description": "$9.000 OFF Con Dinero disponible/acumulable",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
@@ -123,16 +123,16 @@
     "diario": true
   },
   {
-    "id": "cupon-corazon",
+    "id": "cupon-aprovechalo",
     "brand": "Mercado Libre",
-    "title": "Cupón $10.000 OFF",
-    "description": "Lista de productos de Mercado Libre para usar con el cupón.",
+    "title": "Cupón $12.000 OFF",
+    "description": "Compra min $150.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
-    "url": "https://meli.la/15PAWi7",
-    "active": false
+    "url": "https://meli.la/1eezUni",
+    "active": true
   },
   {
     "id": "cupon-ramenpara2",
