@@ -86,8 +86,8 @@
   {
     "id": "cupon-comprasgrandes",
     "brand": "Mercado Libre",
-    "title": "Cupón Diario",
-    "description": "$15.000 OFF Compra min $120.000",
+    "title": "Cupón $15.000 OFF",
+    "description": "Compra min $120.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
@@ -99,8 +99,8 @@
   {
     "id": "cupon-comprasmedianas",
     "brand": "Mercado Libre",
-    "title": "Cupón Diario",
-    "description": "$15.000 OFF Compra min $120.000",
+    "title": "Cupón $15.000 OFF",
+    "description": "Compra min $120.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
@@ -112,8 +112,8 @@
   {
     "id": "cupon-compraschicas",
     "brand": "Mercado Libre",
-    "title": "Cupon Diario",
-    "description": "$9.000 OFF Con Dinero disponible/acumulable",
+    "title": "Cupon $9.000 OFF",
+    "description": "Con Dinero disponible/acumulable",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
