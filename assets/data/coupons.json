@@ -60,28 +60,28 @@
     "active": false
   },
   {
-    "id": "cupon-estadio",
+    "id": "cupon-chefcito",
     "brand": "Mercado Libre",
-    "title": "Cupón $5.000 OFF",
-    "description": "Lista de productos de Mercado Libre para usar con el cupón.",
+    "title": "Cupón $10.000 OFF",
+    "description": "Compra min $10.000 Con dinero disponible/acumulable",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/1QnfAqG",
-    "active": false
+    "active": true
   },
   {
-    "id": "cupon-espacio",
+    "id": "cupon-cocinafriday",
     "brand": "Mercado Libre",
-    "title": "Cupón $5.000 OFF",
-    "description": "Lista de productos de Mercado Libre para usar con el cupón.",
+    "title": "Cupón $12.000 OFF",
+    "description": "Compra min $120.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
-    "url": "https://meli.la/1ymJMEG",
-    "active": false
+    "url": "https://meli.la/2T8A5iu",
+    "active": true
   },
   {
     "id": "cupon-comprasgrandes",
