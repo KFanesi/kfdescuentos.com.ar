@@ -110,7 +110,7 @@
     "diario": false
   },
   {
-    "id": "cupon-compraschicas",
+    "id": "cupon-apurate",
     "brand": "Mercado Libre",
     "title": "Cupon $9.000 OFF",
     "description": "Con Dinero disponible/acumulable",
@@ -119,7 +119,7 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/1yAhbDe",
-    "active": false,
+    "active": true,
     "diario": false
   },
   {
