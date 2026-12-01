@@ -94,7 +94,7 @@
     "expiresAt": null,
     "url": "https://meli.la/1uLuQq3",
     "active": true,
-    "diario": true
+    "diario": false
   },
   {
     "id": "cupon-comprasmedianas",
@@ -107,7 +107,7 @@
     "expiresAt": null,
     "url": "https://meli.la/25R7tsr",
     "active": true,
-    "diario": true
+    "diario": false
   },
   {
     "id": "cupon-compraschicas",
@@ -119,7 +119,7 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/1yAhbDe",
-    "active": true,
+    "active": false,
     "diario": false
   },
   {
@@ -149,14 +149,14 @@
   {
     "id": "cupon-hayamor",
     "brand": "Mercado Libre",
-    "title": "$7.000 OFF Compra min $70.000",
-    "description": "Lista de productos de Mercado Libre para usar con el cupón.",
+    "title": "Cupon $7.000 OFF",
+    "description": "Compra min $70.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/2oFNHFU",
-    "active": true
+    "active": false
   },
   {
     "id": "cupon-misrecomendaciones",
