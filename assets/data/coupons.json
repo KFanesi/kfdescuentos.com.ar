@@ -45,7 +45,7 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/1YDnNHe",
-    "active": true
+    "active": false
   },
   {
     "id": "cupon-BFMELI25K",
@@ -57,10 +57,10 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/18TSTKM",
-    "active": true
+    "active": false
   },
   {
-    "id": "cupon-chefcito",
+    "id": "cupon-imperdible",
     "brand": "Mercado Libre",
     "title": "Cupón $12.000 OFF",
     "description": "Compra min $120.000",
@@ -69,7 +69,7 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/2T8A5iu",
-    "active": true
+    "active": false
   },
   {
     "id": "cupon-cocinafriday",
@@ -119,7 +119,7 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/1yAhbDe",
-    "active": true,
+    "active": false,
     "diario": false
   },
   {
