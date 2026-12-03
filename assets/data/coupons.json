@@ -36,7 +36,7 @@
     "active": false
   },
   {
-    "id": "cupon-BLACKAFF50K",
+    "id": "cupon-NAVIAFF50K",
     "brand": "Mercado Libre",
     "title": "Cupón $50.000 OFF",
     "description": "Compra min $500.000",
@@ -44,11 +44,11 @@
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
-    "url": "https://meli.la/1YDnNHe",
-    "active": false
+    "url": "https://meli.la/2pvkV9Y",
+    "active": true
   },
   {
-    "id": "cupon-AFFBLACK25K",
+    "id": "cupon-NAVIMELI25K",
     "brand": "Mercado Libre",
     "title": "Cupón $25.000 OFF",
     "description": "Compra min $250.000",
@@ -56,14 +56,14 @@
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
-    "url": "https://meli.la/1YDnNHe",
+    "url": "https://meli.la/2T8A5iu",
     "active": true
   },
   {
-    "id": "cupon-SEACABA",
+    "id": "cupon-cuponlobo",
     "brand": "Mercado Libre",
-    "title": "Cupón $12.000 OFF",
-    "description": "Compra min $120.000",
+    "title": "Cupón $15.000 OFF",
+    "description": "Compra min $150.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
@@ -84,7 +84,7 @@
     "active": false
   },
   {
-    "id": "cupon-MELIBLACK15K",
+    "id": "cupon-CUPONMLAR",
     "brand": "Mercado Libre",
     "title": "Cupón $15.000 OFF",
     "description": "Compra min $150.000",
@@ -92,7 +92,7 @@
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
-    "url": "https://meli.la/1uLuQq3",
+    "url": "https://meli.la/18TSTKM",
     "active": true,
     "diario": false
   },
