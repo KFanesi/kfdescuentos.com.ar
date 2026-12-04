@@ -97,10 +97,10 @@
     "diario": false
   },
   {
-    "id": "cupon-PRIMEROS",
+    "id": "cupon-CUPONKFD",
     "brand": "Mercado Libre",
-    "title": "Cupón $7.000 OFF",
-    "description": "Compra min $70.000",
+    "title": "Cupón $25.000 OFF",
+    "description": "Compra min $250.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
