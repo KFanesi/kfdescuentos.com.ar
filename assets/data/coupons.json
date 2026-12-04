@@ -45,10 +45,10 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/2pvkV9Y",
-    "active": true
+    "active": false
   },
   {
-    "id": "cupon-NAVIMELI25K",
+    "id": "cupon-PAPANOEL25K",
     "brand": "Mercado Libre",
     "title": "Cupón $25.000 OFF",
     "description": "Compra min $250.000",
@@ -60,7 +60,7 @@
     "active": true
   },
   {
-    "id": "cupon-cuponlobo",
+    "id": "cupon-REGALOMELI15K",
     "brand": "Mercado Libre",
     "title": "Cupón $15.000 OFF",
     "description": "Compra min $150.000",
@@ -93,7 +93,7 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/18TSTKM",
-    "active": true,
+    "active": false,
     "diario": false
   },
   {
@@ -106,7 +106,7 @@
     "publishedAt": "2026-11-21",
     "expiresAt": null,
     "url": "https://meli.la/25R7tsr",
-    "active": true,
+    "active": false,
     "diario": false
   },
   {
