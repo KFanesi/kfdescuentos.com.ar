@@ -48,10 +48,10 @@
     "active": false
   },
   {
-    "id": "cupon-PAPANOEL25K",
+    "id": "cupon-PARBOLITO20K",
     "brand": "Mercado Libre",
-    "title": "Cupón $25.000 OFF",
-    "description": "Compra min $250.000",
+    "title": "Cupón $20.000 OFF",
+    "description": "Compra min $150.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
@@ -60,15 +60,15 @@
     "active": true
   },
   {
-    "id": "cupon-REGALOMELI15K",
+    "id": "cupon-10KREGALO",
     "brand": "Mercado Libre",
-    "title": "Cupón $15.000 OFF",
-    "description": "Compra min $150.000",
+    "title": "Cupón $10.000 OFF",
+    "description": "Compra min $80.000",
     "conditions": "Revisá las condiciones y el vencimiento en Mercado Libre antes de usarlo.",
     "exclusive": false,
     "publishedAt": "2026-11-21",
     "expiresAt": null,
-    "url": "https://meli.la/1eezUni",
+    "url": "https://meli.la/2pvkV9Y",
     "active": true
   },
   {
